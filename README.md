@@ -31,7 +31,7 @@ The app is written in **Java** with **MVVM + Repository**, uses **Firebase Auth 
 1. Install `Taily.apk` from this repository (or run the app from Android Studio).
 2. Sign in with Google or an email/password account (create one in the app if needed).
 
-That's it. There is no tutorial, no permission prompt and no device setup: any account with no paired tracker automatically gets a simulated pet (Bella) with a moving map, Home and Park safe zones, history and alerts. The sample is local to the device and is cleared on logout. Tapping the sample-mode card in Settings lets you leave sample mode and pair a real tracker, and **Try demo mode** on the login screen still gives the same sample without an account or network.
+That's it: any account with no paired tracker automatically gets a simulated pet (Bella) with a moving map, Home and Park safe zones, history and alerts, with no device setup needed. The normal first-run tutorial and notification permission prompt still appear. The sample is local to the device and is cleared on logout. Tapping the sample-mode card in Settings lets you leave sample mode and pair a real tracker, and **Try demo mode** on the login screen still gives the same sample without an account or network.
 
 The checked-in `app/google-services.json` already contains the Firebase project used by the shared APK. Testers do not need to create or configure any Firebase project; only the developer needs the Firebase rules, Auth providers and Cloud Functions deployed for that project.
 
