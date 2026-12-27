@@ -1,17 +1,12 @@
 package com.example.pawtrack.ui.main;
 
-import android.Manifest;
 import android.content.Intent;
-import android.content.SharedPreferences;
-import android.content.pm.PackageManager;
-import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 
 import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
@@ -25,11 +20,9 @@ import com.example.pawtrack.ui.geofence.GeofenceFragment;
 import com.example.pawtrack.ui.history.HistoryFragment;
 import com.example.pawtrack.ui.map.LiveMapFragment;
 import com.example.pawtrack.ui.settings.SettingsFragment;
-import com.example.pawtrack.ui.tutorial.TutorialController;
 import com.example.pawtrack.ui.tutorial.TutorialStep;
 import com.example.pawtrack.utils.Constants;
 import com.example.pawtrack.utils.SessionManager;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
 /**
  * Hosts the five bottom-navigation screens plus the settings screen.
@@ -48,16 +41,11 @@ public class MainActivity extends AppCompatActivity {
     private static final String TAG_PETS = "tab_pets";
     private static final String TAG_SETTINGS = "tab_settings";
 
-    private static final int REQUEST_NOTIFICATIONS = 410;
-    private static final String PREFS_PERMISSIONS = "pawtrack_permissions";
-    private static final String KEY_NOTIFICATION_ASKED = "notification_asked";
-
     private ActivityMainBinding binding;
     private int currentTabId = View.NO_ID;
     private int lastContentTab = R.id.nav_map;
     private boolean settingsVisible;
     private OnBackPressedCallback settingsBackCallback;
-    private TutorialController tutorialController;
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -94,10 +82,6 @@ public class MainActivity extends AppCompatActivity {
         MqttTrackerRepository.get(this).syncWithSession();
 
         handleIntentExtras(getIntent());
-        requestNotificationPermissionOnce();
-
-        tutorialController = new TutorialController(this);
-        binding.getRoot().post(tutorialController::startIfNeeded);
     }
 
     @Override
@@ -336,34 +320,5 @@ public class MainActivity extends AppCompatActivity {
         if (fragment instanceof LiveMapFragment) {
             ((LiveMapFragment) fragment).focusOn(lat, lng);
         }
-    }
-
-    private void requestNotificationPermissionOnce() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
-            return;
-        }
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
-                == PackageManager.PERMISSION_GRANTED) {
-            return;
-        }
-        SharedPreferences prefs = getSharedPreferences(PREFS_PERMISSIONS, MODE_PRIVATE);
-        if (shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)) {
-            new MaterialAlertDialogBuilder(this)
-                    .setTitle(R.string.permission_rationale_notifications_title)
-                    .setMessage(R.string.permission_rationale_notifications_text)
-                    .setPositiveButton(R.string.action_allow, (dialog, which) -> {
-                        prefs.edit().putBoolean(KEY_NOTIFICATION_ASKED, true).apply();
-                        requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS},
-                                REQUEST_NOTIFICATIONS);
-                    })
-                    .setNegativeButton(R.string.action_cancel, null)
-                    .show();
-            return;
-        }
-        if (prefs.getBoolean(KEY_NOTIFICATION_ASKED, false)) {
-            return;
-        }
-        prefs.edit().putBoolean(KEY_NOTIFICATION_ASKED, true).apply();
-        requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, REQUEST_NOTIFICATIONS);
     }
 }

@@ -458,7 +458,10 @@
     <string name="version_format">Version %1$s</string>
     <string name="logout_confirm_title">Log out?</string>
     <string name="logout_confirm_message">You will need to sign in again to see your pet.</string>
-    <string name="demo_note">Demo mode is on. Pet, zones and alerts are simulated locally.</string>
+    <string name="demo_note">Sample mode is on. No tracker is paired yet, so the pet, zones and alerts are simulated.</string>
+<string name="demo_note_account">Sample mode is on. Pet, zones and alerts are simulated - tap to connect a real tracker.</string>
+<string name="connect_real_tracker_title">Connect a real tracker</string>
+<string name="connect_real_tracker_message">Leave sample mode and pair your tracker using the device ID or QR code?</string>
     <string name="error_select_device">Select a pet first.</string>
 
     <!-- Notifications from FCM (data-only payloads include a message, these are fallbacks) -->

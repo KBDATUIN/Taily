@@ -93,44 +93,41 @@ public final class SessionManager {
         }
     }
 
+    @Nullable
+    private FirebaseUser firebaseUserOrNull() {
+        try {
+            return FirebaseAuth.getInstance().getCurrentUser();
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     public String getEmail() {
+        FirebaseUser user = firebaseUserOrNull();
+        if (user != null && user.getEmail() != null && !user.getEmail().isEmpty()) {
+            return user.getEmail();
+        }
         if (isDemoMode()) {
             return prefs.getString(Constants.KEY_DEMO_EMAIL, Constants.DEMO_EMAIL);
-        }
-        try {
-            FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
-            if (user != null && user.getEmail() != null) {
-                return user.getEmail();
-            }
-        } catch (Exception ignored) {
         }
         return "";
     }
 
     public String getDisplayName() {
+        FirebaseUser user = firebaseUserOrNull();
+        if (user != null && user.getDisplayName() != null && !user.getDisplayName().isEmpty()) {
+            return user.getDisplayName();
+        }
         if (isDemoMode()) {
             return prefs.getString(Constants.KEY_DEMO_NAME, "Demo user");
-        }
-        try {
-            FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
-            if (user != null && user.getDisplayName() != null) {
-                return user.getDisplayName();
-            }
-        } catch (Exception ignored) {
         }
         return "";
     }
 
     public String getPhotoUrl() {
-        if (isDemoMode()) {
-            return "";
-        }
-        try {
-            FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
-            if (user != null && user.getPhotoUrl() != null) {
-                return user.getPhotoUrl().toString();
-            }
-        } catch (Exception ignored) {
+        FirebaseUser user = firebaseUserOrNull();
+        if (user != null && user.getPhotoUrl() != null) {
+            return user.getPhotoUrl().toString();
         }
         return "";
     }
@@ -138,6 +135,16 @@ public final class SessionManager {
     /** Clears app-side session state. FirebaseAuth sign-out is done by AuthRepository. */
     public void setDemoDisplayName(String name) {
         prefs.edit().putString(Constants.KEY_DEMO_NAME, name).apply();
+    }
+
+    public void exitDemoMode() {
+        prefs.edit()
+                .remove(Constants.KEY_DEMO_MODE)
+                .remove(Constants.KEY_DEMO_EMAIL)
+                .remove(Constants.KEY_DEMO_NAME)
+                .remove(Constants.KEY_SELECTED_DEVICE)
+                .apply();
+        selectedDeviceId.setValue(null);
     }
 
     public void clearSession() {

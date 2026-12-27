@@ -76,7 +76,7 @@ public class AuthRepository {
                     }
                     ensureProfile(user);
                     FcmTokenManager.refreshToken();
-                    callback.onSuccess();
+                    maybeStartSampleMode(callback::onSuccess);
                 });
     }
 
@@ -141,7 +141,7 @@ public class AuthRepository {
                     syncGoogleProfile(user, displayName, photoUrl, () -> {
                         ensureProfile(auth.getCurrentUser() == null ? user : auth.getCurrentUser());
                         FcmTokenManager.refreshToken();
-                        callback.onSuccess();
+                        maybeStartSampleMode(callback::onSuccess);
                     });
                 });
     }
@@ -400,6 +400,38 @@ public class AuthRepository {
         }
     }
 
+    private void maybeStartSampleMode(@NonNull Runnable onDone) {
+        if (SessionManager.get().isDemoMode()) {
+            onDone.run();
+            return;
+        }
+        FirebaseUser user = currentUser();
+        if (user == null) {
+            onDone.run();
+            return;
+        }
+        try {
+            FirebaseDatabase.getInstance()
+                    .getReference(Constants.DB_USERS)
+                    .child(user.getUid())
+                    .child(Constants.DB_USER_DEVICES)
+                    .get()
+                    .addOnCompleteListener(task -> {
+                        boolean hasDevices = task.isSuccessful()
+                                && task.getResult() != null
+                                && task.getResult().hasChildren();
+                        if (!hasDevices) {
+                            SessionManager.get().startDemoSession();
+                            DemoBackend.get(context).start();
+                        }
+                        onDone.run();
+                    });
+        } catch (Exception e) {
+            Log.w(TAG, "Could not check for sample mode", e);
+            onDone.run();
+        }
+    }
+
     private void deleteUserAndCloudData(FirebaseUser user, ResultCallback callback) {
         FcmTokenManager.removeToken();
         String uid = user.getUid();
@@ -482,6 +514,12 @@ public class AuthRepository {
         SessionManager.get().startDemoSession();
         DemoBackend.get(context).start();
         callback.onSuccess();
+    }
+
+    public void exitSampleMode() {
+        MqttTrackerRepository.get(context).stop();
+        DemoBackend.get(context).stopAndReset();
+        SessionManager.get().exitDemoMode();
     }
 
     public void logout() {
@@ -592,7 +630,7 @@ public class AuthRepository {
             }
             ensureProfile(auth.getCurrentUser());
             FcmTokenManager.refreshToken();
-            callback.onSuccess();
+            maybeStartSampleMode(callback::onSuccess);
         });
     }
 

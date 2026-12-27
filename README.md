@@ -26,15 +26,14 @@ The app is written in **Java** with **MVVM + Repository**, uses **Firebase Auth 
 - Firebase CLI and Node.js 20 for deploying Cloud Functions.
 - Node.js 18+ only if you want to run the tracker simulator.
 
-## Quick start: Demo mode
+## Quick start: zero-setup testers
 
-1. Open the project root in Android Studio and let Gradle sync.
-2. Run the app on an emulator or phone (minSdk 24).
-3. Tap **Try demo mode**.
+1. Install `Taily.apk` from this repository (or run the app from Android Studio).
+2. Sign in with Google or an email/password account (create one in the app if needed).
 
-Demo mode needs no Firebase project, no hardware and no network. It simulates pet **Bella / PET001** near Manila, a Home and Park zone, a moving trail, battery drain, automatic charging below 20%, and alerts. The demo data is local and is cleared on logout.
+That's it. There is no tutorial, no permission prompt and no device setup: any account with no paired tracker automatically gets a simulated pet (Bella) with a moving map, Home and Park safe zones, history and alerts. The sample is local to the device and is cleared on logout. Tapping the sample-mode card in Settings lets you leave sample mode and pair a real tracker, and **Try demo mode** on the login screen still gives the same sample without an account or network.
 
-The checked-in `app/google-services.json` is a harmless placeholder so the project builds before you connect Firebase. Cloud sign-in will not work until you replace it.
+The checked-in `app/google-services.json` already contains the Firebase project used by the shared APK. Testers do not need to create or configure any Firebase project; only the developer needs the Firebase rules, Auth providers and Cloud Functions deployed for that project.
 
 ## Build and test
 
