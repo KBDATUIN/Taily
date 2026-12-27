@@ -1,6 +1,6 @@
-# PawTrack
+# Taily
 
-PawTrack is an Android app for a custom **ESP32-S3 + A7670E** GPS pet tracker. It shows the pet on an OpenStreetMap, records routes, manages safe zones, and delivers geofence, low-battery, offline and charging alerts.
+Taily is an Android app for a custom **ESP32-S3 + A7670E** GPS pet tracker. It shows the pet on an OpenStreetMap, records routes, manages safe zones, and delivers geofence, low-battery, offline and charging alerts.
 
 The app is written in **Java** with **MVVM + Repository**, uses **Firebase Auth / Realtime Database / Storage / Cloud Messaging**, and includes Firebase security rules, Cloud Functions and a tracker simulator.
 
@@ -306,7 +306,7 @@ firebase.json        Firebase CLI configuration and emulator ports
 
 - **Firebase configuration error:** replace the placeholder `google-services.json` and confirm the package name is `com.example.pawtrack`.
 - **Google sign-in fails:** check the web client ID, SHA-1 fingerprint, OAuth consent screen and that the Google provider is enabled. If the project is in Testing, add the account as a test user or publish the app.
-- **No Google allow/deny screen:** Google only asks once per Google account. Revoke PawTrack at <https://myaccount.google.com/permissions> or test with an account that has never authorized the app.
+- **No Google allow/deny screen:** Google only asks once per Google account. Revoke Taily at <https://myaccount.google.com/permissions> or test with an account that has never authorized the app.
 - **"Verify your email" on every sign-in:** open the latest verification email (including spam), then sign in again. Each rejected sign-in sends a new link, which can also be throttled by Firebase after repeated attempts.
 - **No live updates in cloud mode:** add the pet first so the owner index exists, then verify the simulator receives HTTP 200 and the function logs.
 - **No alerts:** deploy the functions, check `firebase functions:log`, confirm the pet is linked to the account and the zone is active with the desired enter/exit toggle.
