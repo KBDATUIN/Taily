@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_horizontal_padding">32dp</dimen>
+    <dimen name="screen_top_padding">20dp</dimen>
+    <dimen name="section_spacing">28dp</dimen>
+    <dimen name="hero_paw_size">168dp</dimen>
+</resources>

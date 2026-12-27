@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PawTrack design system - dark theme. -->
+    <color name="orange_primary">#A5CDB4</color>
+    <color name="on_orange_primary">#0D2016</color>
+    <color name="orange_primary_container">#2B4C3A</color>
+    <color name="on_orange_primary_container">#D6E9DC</color>
+
+    <color name="teal_secondary">#B4C8BA</color>
+    <color name="on_teal_secondary">#14251B</color>
+    <color name="teal_secondary_container">#31483A</color>
+    <color name="on_teal_secondary_container">#DCE9DF</color>
+
+    <color name="tertiary">#D8C29A</color>
+    <color name="on_tertiary">#3A2E17</color>
+    <color name="tertiary_container">#52452A</color>
+    <color name="on_tertiary_container">#F5E5C6</color>
+
+    <color name="background_light">#0E1411</color>
+    <color name="on_background_light">#E2E7E2</color>
+    <color name="login_gradient_start">#101713</color>
+    <color name="login_gradient_end">#0C110E</color>
+    <color name="login_background">#0E1411</color>
+    <color name="field_placeholder">#8CA9B4AC</color>
+    <color name="login_hero_fade_bottom">#0E1411</color>
+    <color name="login_hero_fade_bottom_end">#000E1411</color>
+    <color name="login_branding_title">#EAF1EB</color>
+    <color name="login_branding_tagline">#C3D6CA</color>
+    <color name="surface_light">#131A16</color>
+    <color name="surface_dim_light">#0E1411</color>
+    <color name="surface_bright_light">#2B352F</color>
+    <color name="surface_container_lowest_light">#0B100D</color>
+    <color name="surface_container_low_light">#151D18</color>
+    <color name="surface_container_light">#19221C</color>
+    <color name="surface_container_high_light">#202A24</color>
+    <color name="surface_container_highest_light">#28332C</color>
+    <color name="surface_variant_light">#26312B</color>
+    <color name="on_surface_light">#E2E7E2</color>
+    <color name="on_surface_variant_light">#A9B4AC</color>
+    <color name="outline_light">#7A867E</color>
+    <color name="outline_variant_light">#2D3832</color>
+    <color name="surface_inverse_light">#E4EAE4</color>
+    <color name="on_surface_inverse_light">#1A231D</color>
+    <color name="primary_inverse_light">#2F5D46</color>
+    <color name="scrim_light">#99000000</color>
+
+    <color name="error_red">#F2B8B5</color>
+    <color name="on_error_red">#601410</color>
+    <color name="error_container">#8C1D18</color>
+    <color name="on_error_container">#F9DEDC</color>
+
+    <color name="success_green">#9EC9AC</color>
+    <color name="online_green">#7FC39A</color>
+    <color name="offline_gray">#98A29B</color>
+    <color name="amber_warning">#E2BC79</color>
+    <color name="warning_container">#3F2F10</color>
+    <color name="on_warning_container">#F4DFB3</color>
+
+    <color name="status_online_bg">#223C2D</color>
+    <color name="status_online_text">#A9D7B8</color>
+    <color name="status_offline_bg">#28322C</color>
+    <color name="status_offline_text">#C0CAC3</color>
+
+    <color name="brand_forest_deep">#1E3A2D</color>
+    <color name="brand_forest_dark">#12241B</color>
+    <color name="brand_teal_deep">#335344</color>
+    <color name="on_brand_muted">#C3D6CA</color>
+    <color name="on_brand_disabled">#93A99A</color>
+    <color name="hero_gradient_start">#2F5B45</color>
+    <color name="hero_gradient_end">#1C3B2C</color>
+
+    <color name="status_online">#7FC39A</color>
+    <color name="status_offline">#98A29B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="map_overlay_scrim">#88000000</color>
+    <color name="trail_orange">#F2A65E</color>
+    <color name="fence_teal_fill">#337FB093</color>
+    <color name="fence_teal_stroke">#7FB093</color>
+    <color name="fence_inactive_fill">#22888888</color>
+    <color name="fence_inactive_stroke">#888888</color>
+    <color name="layout_scrim">#88000000</color>
+    <color name="user_location_blue">#8FC3D6</color>
+
+    <!-- Deep brand surfaces stay fixed in dark mode; these values are unused there. -->
+</resources>

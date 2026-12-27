@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings is hosted by MainActivity but is no longer a bottom-navigation tab. -->
+    <item name="nav_settings" type="id" />
+</resources>

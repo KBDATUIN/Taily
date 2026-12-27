@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PawTrack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorOnPrimary">@color/on_orange_primary</item>
+        <item name="colorPrimaryContainer">@color/orange_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_orange_primary_container</item>
+        <item name="colorPrimaryInverse">@color/primary_inverse_light</item>
+
+        <item name="colorSecondary">@color/teal_secondary</item>
+        <item name="colorOnSecondary">@color/on_teal_secondary</item>
+        <item name="colorSecondaryContainer">@color/teal_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_teal_secondary_container</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorOnBackground">@color/on_background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        <item name="colorSurfaceDim">@color/surface_dim_light</item>
+        <item name="colorSurfaceBright">@color/surface_bright_light</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_container_lowest_light</item>
+        <item name="colorSurfaceContainerLow">@color/surface_container_low_light</item>
+        <item name="colorSurfaceContainer">@color/surface_container_light</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high_light</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_container_highest_light</item>
+        <item name="colorSurfaceInverse">@color/surface_inverse_light</item>
+        <item name="colorOnSurfaceInverse">@color/on_surface_inverse_light</item>
+        <item name="colorOutline">@color/outline_light</item>
+        <item name="colorOutlineVariant">@color/outline_variant_light</item>
+        <item name="scrimBackground">@color/scrim_light</item>
+
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/on_error_red</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/on_error_container</item>
+
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:ignore="NewApi">false</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:windowAnimationStyle">@style/Animation.PawTrack.Activity</item>
+        <item name="android:windowContentTransitions">true</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.PawTrack.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PawTrack.BottomSheet</item>
+        <item name="materialCardViewStyle">@style/Widget.PawTrack.Card</item>
+        <item name="textInputStyle">@style/Widget.PawTrack.TextField</item>
+        <item name="bottomNavigationStyle">@style/Widget.PawTrack.BottomNav</item>
+    </style>
+
+    <style name="Theme.PawTrack.Splash" parent="Theme.PawTrack">
+        <item name="android:windowBackground">@color/brand_forest_dark</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/brand_forest_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_splash_blank</item>
+        <item name="android:statusBarColor">@color/brand_forest_dark</item>
+        <item name="android:navigationBarColor">@color/brand_forest_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:ignore="NewApi">false</item>
+    </style>
+
+</resources>
+
+

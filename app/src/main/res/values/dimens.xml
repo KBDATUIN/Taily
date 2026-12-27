@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_10">10dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_14">14dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_18">18dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_28">28dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="screen_horizontal_padding">24dp</dimen>
+    <dimen name="screen_top_padding">16dp</dimen>
+    <dimen name="screen_bottom_padding">28dp</dimen>
+    <dimen name="section_spacing">28dp</dimen>
+    <dimen name="list_item_spacing">14dp</dimen>
+
+    <!-- Shapes -->
+    <dimen name="corner_xs">12dp</dimen>
+    <dimen name="corner_sm">16dp</dimen>
+    <dimen name="corner_md">20dp</dimen>
+    <dimen name="corner_card">24dp</dimen>
+    <dimen name="corner_hero">28dp</dimen>
+    <dimen name="corner_pill">100dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="elevation_flat">0dp</dimen>
+    <dimen name="elevation_raised">2dp</dimen>
+    <dimen name="elevation_subtle">4dp</dimen>
+    <dimen name="elevation_floating">8dp</dimen>
+
+    <!-- Controls -->
+    <dimen name="app_bar_height">68dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_height_small">48dp</dimen>
+    <dimen name="input_corner">16dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="icon_button_size">44dp</dimen>
+    <dimen name="icon_sm">18dp</dimen>
+    <dimen name="icon_md">22dp</dimen>
+    <dimen name="list_row_min_height">60dp</dimen>
+    <dimen name="divider_inset">64dp</dimen>
+    <dimen name="icon_tile_size">40dp</dimen>
+    <dimen name="avatar_sm">48dp</dimen>
+    <dimen name="avatar_md">56dp</dimen>
+    <dimen name="avatar_lg">64dp</dimen>
+    <dimen name="avatar_xl">128dp</dimen>
+    <dimen name="empty_icon_circle">76dp</dimen>
+    <dimen name="nav_icon_size">24dp</dimen>
+    <dimen name="top_overlay_margin">14dp</dimen>
+    <dimen name="map_control_margin">18dp</dimen>
+    <dimen name="hero_paw_size">104dp</dimen>
+</resources>

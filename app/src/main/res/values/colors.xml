@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        PawTrack design system - light theme.
+        The legacy resource names (orange_primary, teal_secondary, trail_orange) are
+        referenced from Java and kept intentionally; their values are the forest palette.
+    -->
+    <color name="orange_primary">#2F5D46</color>
+    <color name="on_orange_primary">#FFFFFF</color>
+    <color name="orange_primary_container">#DCEADF</color>
+    <color name="on_orange_primary_container">#10251A</color>
+
+    <color name="teal_secondary">#5C7867</color>
+    <color name="on_teal_secondary">#FFFFFF</color>
+    <color name="teal_secondary_container">#E3ECE4</color>
+    <color name="on_teal_secondary_container">#16221B</color>
+
+    <color name="tertiary">#6B5C3E</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#F1E5CF</color>
+    <color name="on_tertiary_container">#251A05</color>
+
+    <color name="background_light">#F5F3ED</color>
+    <color name="on_background_light">#1B211D</color>
+    <color name="login_gradient_start">#F7F6F1</color>
+    <color name="login_gradient_end">#F1EFE8</color>
+    <color name="login_background">#F5F4EE</color>
+    <color name="field_placeholder">#8C5A635C</color>
+    <color name="login_hero_fade_bottom">#F5F4EE</color>
+    <color name="login_hero_fade_bottom_end">#00F5F4EE</color>
+    <color name="login_primary_action">#315742</color>
+    <color name="login_branding_title">#315742</color>
+    <color name="login_branding_tagline">#315742</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dim_light">#E4E2DA</color>
+    <color name="surface_bright_light">#FFFFFF</color>
+    <color name="surface_container_lowest_light">#FFFFFF</color>
+    <color name="surface_container_low_light">#FAF8F2</color>
+    <color name="surface_container_light">#F2F0E8</color>
+    <color name="surface_container_high_light">#ECE9E0</color>
+    <color name="surface_container_highest_light">#E6E3DA</color>
+    <color name="surface_variant_light">#ECE9E1</color>
+    <color name="on_surface_light">#1B211D</color>
+    <color name="on_surface_variant_light">#5A635C</color>
+    <color name="outline_light">#A9B1A9</color>
+    <color name="outline_variant_light">#E0E2D9</color>
+    <color name="surface_inverse_light">#1E2A23</color>
+    <color name="on_surface_inverse_light">#EAF1EB</color>
+    <color name="primary_inverse_light">#A9D3B6</color>
+    <color name="scrim_light">#66000000</color>
+
+    <color name="error_red">#A9443A</color>
+    <color name="on_error_red">#FFFFFF</color>
+    <color name="error_container">#F6DDD9</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <color name="success_green">#2E6B45</color>
+    <color name="online_green">#2E7D4F</color>
+    <color name="offline_gray">#7A837C</color>
+    <color name="amber_warning">#9A6A1E</color>
+    <color name="warning_container">#F7E8CB</color>
+    <color name="on_warning_container">#402D09</color>
+
+    <!-- Status pills: container + matching text color, readable in both themes. -->
+    <color name="status_online_bg">#DDEFE3</color>
+    <color name="status_online_text">#1E5B38</color>
+    <color name="status_offline_bg">#ECEEEA</color>
+    <color name="status_offline_text">#5F6A63</color>
+
+    <!-- Deep brand surfaces (hero cards, splash). Fixed across themes; content is white. -->
+    <color name="brand_forest_deep">#2A513D</color>
+    <color name="brand_forest_dark">#1A3628</color>
+    <color name="brand_teal_deep">#46685A</color>
+    <color name="on_brand_muted">#CFE0D5</color>
+    <color name="on_brand_disabled">#A9BFB0</color>
+    <color name="hero_gradient_start">#2F5B45</color>
+    <color name="hero_gradient_end">#1C3B2C</color>
+
+    <!-- Legacy fixed colors kept for Java and map rendering. -->
+    <color name="status_online">#2E7D4F</color>
+    <color name="status_offline">#7A837C</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#000000FF</color>
+    <color name="transparent">#00000000</color>
+    <color name="map_overlay_scrim">#66000000</color>
+    <color name="trail_orange">#D97A36</color>
+    <color name="fence_teal_fill">#333C7A5C</color>
+    <color name="fence_teal_stroke">#3C7A5C</color>
+    <color name="fence_inactive_fill">#22888888</color>
+    <color name="fence_inactive_stroke">#888888</color>
+    <color name="layout_scrim">#66000000</color>
+    <color name="user_location_blue">#2C6E8A</color>
+</resources>

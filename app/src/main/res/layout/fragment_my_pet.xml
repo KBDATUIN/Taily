@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_horizontal_padding"
+        android:paddingTop="@dimen/space_12"
+        android:paddingBottom="@dimen/screen_bottom_padding">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.PawTrack.Card.Hero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="@dimen/elevation_flat">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_hero_gradient">
+
+                <ImageView
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:layout_gravity="end|bottom"
+                    android:layout_marginEnd="@dimen/space_10"
+                    android:alpha="0.1"
+                    android:importantForAccessibility="no"
+                    android:rotation="-12"
+                    android:src="@drawable/ic_paw"
+                    app:tint="@color/white" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="88dp"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/space_18"
+                    android:paddingVertical="@dimen/space_14">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_pet_count"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/cabinet_grotesk_extrabold"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/white"
+                            android:textSize="30sp" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_add_pet"
+                        style="@style/Widget.PawTrack.Button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:layout_marginStart="@dimen/space_10"
+                        android:minHeight="44dp"
+                        android:paddingStart="@dimen/space_14"
+                        android:paddingEnd="@dimen/space_16"
+                        android:text="@string/action_add_pet_short"
+                        android:textColor="@color/brand_forest_deep"
+                        app:backgroundTint="@color/white"
+                        app:cornerRadius="@dimen/corner_pill"
+                        app:icon="@drawable/ic_add"
+                        app:iconSize="18dp"
+                        app:iconTint="@color/brand_forest_deep"
+                        app:strokeWidth="0dp" />
+                </LinearLayout>
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            style="@style/Widget.PawTrack.SectionLabel"
+            android:layout_marginStart="@dimen/space_4"
+            android:layout_marginTop="@dimen/space_16"
+            android:text="@string/nav_pets" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_pets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_6"
+            android:clipToPadding="false"
+            android:nestedScrollingEnabled="false" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/empty_state"
+            style="@style/Widget.PawTrack.EmptyCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:visibility="gone"
+            app:strokeColor="?attr/colorOutlineVariant"
+            app:strokeWidth="@dimen/card_stroke">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/space_24"
+                android:paddingVertical="@dimen/space_20">
+
+                <FrameLayout
+                    android:layout_width="@dimen/empty_icon_circle"
+                    android:layout_height="@dimen/empty_icon_circle"
+                    android:background="@drawable/bg_circle_orange_container">
+
+                    <ImageView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/app_name"
+                        android:src="@drawable/ic_paw"
+                        app:tint="?attr/colorPrimary" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:gravity="center"
+                    android:text="@string/empty_pets_title"
+                    android:textAppearance="@style/TextAppearance.PawTrack.Headline" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_6"
+                    android:gravity="center"
+                    android:text="@string/empty_pets_body"
+                    android:textAppearance="@style/TextAppearance.PawTrack.BodyMuted" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_empty_add_pet"
+                    style="@style/Widget.PawTrack.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/action_add_pet"
+                    app:icon="@drawable/ic_add"
+                    app:iconTint="?attr/colorOnPrimary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

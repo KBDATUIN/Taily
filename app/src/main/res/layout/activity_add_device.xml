@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.PawTrack.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/cd_back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/add_device_title" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_horizontal_padding"
+            android:paddingTop="@dimen/space_16"
+            android:paddingEnd="@dimen/screen_horizontal_padding"
+            android:paddingBottom="@dimen/space_32">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PawTrack.Card.Hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                app:cardElevation="@dimen/elevation_raised">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_hero_gradient"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingStart="@dimen/space_24"
+                    android:paddingTop="@dimen/space_28"
+                    android:paddingEnd="@dimen/space_24"
+                    android:paddingBottom="@dimen/space_24">
+
+                    <FrameLayout
+                        android:layout_width="@dimen/avatar_xl"
+                        android:layout_height="@dimen/avatar_xl">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/img_photo"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_circle_white"
+                            android:clickable="true"
+                            android:contentDescription="@string/cd_pet_photo"
+                            android:focusable="true"
+                            android:padding="@dimen/space_4"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_placeholder_pet"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.PawTrack.Circle" />
+
+                        <FrameLayout
+                            android:layout_width="@dimen/icon_tile_size"
+                            android:layout_height="@dimen/icon_tile_size"
+                            android:layout_gravity="bottom|end"
+                            android:background="@drawable/bg_camera_badge">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_photo"
+                                app:tint="@color/white" />
+                        </FrameLayout>
+                    </FrameLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_photo"
+                        style="@style/Widget.PawTrack.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height_small"
+                        android:layout_marginTop="@dimen/space_10"
+                        android:text="@string/choose_photo"
+                        android:textColor="@color/white"
+                        app:icon="@drawable/ic_photo"
+                        app:iconTint="@color/white" />
+
+                    <TextView
+                        style="@style/Widget.AppCompat.TextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_6"
+                        android:gravity="center"
+                        android:text="@string/add_device_intro"
+                        android:textAppearance="@style/TextAppearance.PawTrack.BodySmall"
+                        android:textColor="@color/on_brand_muted" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.PawTrack.SectionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_4"
+                android:layout_marginTop="@dimen/section_spacing"
+                android:text="@string/section_pet_details" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PawTrack.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_20">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.PawTrack.TextField"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:startIconDrawable="@drawable/ic_paw">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_pet_name"
+                            style="@style/Widget.PawTrack.TextField.EditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/hint_pet_name"
+                            android:inputType="textCapWords"
+                            android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.PawTrack.TextField"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_14"
+                        app:helperText="@string/device_id_helper"
+                        app:startIconDrawable="@drawable/ic_qr">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_device_id"
+                            style="@style/Widget.PawTrack.TextField.EditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/hint_device_id"
+                            android:inputType="textVisiblePassword"
+                            android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_scan"
+                        style="@style/Widget.PawTrack.Button.Tonal"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginTop="@dimen/space_18"
+                        android:text="@string/scan_qr"
+                        app:icon="@drawable/ic_qr" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_save"
+                style="@style/Widget.PawTrack.Button"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/section_spacing"
+                android:text="@string/save_pet"
+                app:icon="@drawable/ic_check" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progress"
+                style="@style/Widget.PawTrack.Progress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:indeterminate="true"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

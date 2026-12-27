@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "995129099471",
+    "firebase_url": "https://pawtrack-92fa7-default-rtdb.firebaseio.com",
+    "project_id": "pawtrack-92fa7",
+    "storage_bucket": "pawtrack-92fa7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995129099471:android:09e953bc30d582b5b5e3ba",
+        "android_client_info": {
+          "package_name": "com.example.pawtrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995129099471-23eqen1prlu7841hhsei4hd8ttp7ob8h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pawtrack",
+            "certificate_hash": "bcc83a441bec9e441ae8f6d8869cd02a6804d5a7"
+          }
+        },
+        {
+          "client_id": "995129099471-0ukfcvv7r05ju0lhq089487du06ukkdm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCos5LLLshlVndid9O3_ey_zS0foLVfg70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995129099471-0ukfcvv7r05ju0lhq089487du06ukkdm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

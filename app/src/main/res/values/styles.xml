@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App type scale: one sans family everywhere, tracked overlines -->
+    <style name="TextAppearance.PawTrack.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.AuthTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">25sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Brand" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.TitleSmall" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">4sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.BodyMuted" parent="TextAppearance.PawTrack.Body">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.FieldHint" parent="TextAppearance.PawTrack.BodySmall">
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.LabelSmall" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.PawTrack.Section" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Reusable labels -->
+    <style name="Widget.PawTrack.SectionLabel" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Section</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Widget.PawTrack.StatValue" parent="Widget.AppCompat.TextView">
+        <item name="android:fontFamily">@font/cabinet_grotesk_extrabold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Widget.PawTrack.StatLabel" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Caption</item>
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <!-- Surfaces -->
+    <style name="Widget.PawTrack.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/corner_card</item>
+        <item name="cardElevation">@dimen/elevation_raised</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">@dimen/card_stroke</item>
+    </style>
+
+    <style name="Widget.PawTrack.Card.Filled" parent="Widget.PawTrack.Card">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardElevation">@dimen/elevation_flat</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.PawTrack.Card.Floating" parent="Widget.PawTrack.Card">
+        <item name="cardElevation">@dimen/elevation_floating</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.PawTrack.Card.Hero" parent="Widget.PawTrack.Card">
+        <item name="cardCornerRadius">@dimen/corner_hero</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardElevation">@dimen/elevation_flat</item>
+    </style>
+
+    <!-- Buttons: pill shaped with generous height -->
+    <style name="Widget.PawTrack.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/space_24</item>
+        <item name="android:paddingEnd">@dimen/space_24</item>
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Label</item>
+        <item name="cornerRadius">@dimen/corner_pill</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">@dimen/space_10</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <style name="Widget.PawTrack.Button.Tonal" parent="Widget.PawTrack.Button">
+        <item name="backgroundTint">?attr/colorPrimaryContainer</item>
+        <item name="android:textColor">?attr/colorOnPrimaryContainer</item>
+        <item name="iconTint">?attr/colorOnPrimaryContainer</item>
+    </style>
+
+    <style name="Widget.PawTrack.Button.Outlined" parent="Widget.PawTrack.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.PawTrack.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/button_height_small</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/space_14</item>
+        <item name="android:paddingEnd">@dimen/space_14</item>
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Label</item>
+        <item name="cornerRadius">@dimen/corner_pill</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">@dimen/space_8</item>
+    </style>
+
+    <style name="Widget.PawTrack.Button.Danger" parent="Widget.PawTrack.Button.Outlined">
+        <item name="strokeColor">?attr/colorError</item>
+        <item name="android:textColor">?attr/colorError</item>
+        <item name="iconTint">?attr/colorError</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+    </style>
+
+    <!-- Inputs: soft filled fields -->
+    <style name="Widget.PawTrack.TextField" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">?attr/colorSurfaceContainerHigh</item>
+        <item name="boxCornerRadiusTopStart">@dimen/input_corner</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/input_corner</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/input_corner</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/input_corner</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="hintTextAppearance">@style/TextAppearance.PawTrack.BodySmall</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.PawTrack.Caption</item>
+        <item name="errorTextAppearance">@style/TextAppearance.PawTrack.Caption</item>
+        <item name="endIconMinSize">56dp</item>
+        <item name="endIconTint">?attr/colorOnSurfaceVariant</item>
+        <item name="startIconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.PawTrack.TextField.EditText" parent="Widget.Material3.TextInputEditText.FilledBox">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingTop">@dimen/space_14</item>
+        <item name="android:paddingBottom">@dimen/space_14</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Body</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textColorHint">@color/field_placeholder</item>
+    </style>
+
+    <!-- Chips and icon buttons -->
+    <style name="Widget.PawTrack.IconButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minWidth">@dimen/icon_button_size</item>
+        <item name="android:minHeight">@dimen/icon_button_size</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="cornerRadius">22dp</item>
+        <item name="iconSize">22dp</item>
+        <item name="iconPadding">0dp</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <style name="Widget.PawTrack.IconButton.Tonal" parent="Widget.PawTrack.IconButton">
+        <item name="backgroundTint">?attr/colorSurfaceContainerHigh</item>
+        <item name="iconTint">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.PawTrack.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipMinHeight">44dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.PawTrack.Pill</item>
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.LabelSmall</item>
+        <item name="chipStartPadding">@dimen/space_10</item>
+        <item name="chipEndPadding">@dimen/space_12</item>
+        <item name="iconStartPadding">@dimen/space_4</item>
+    </style>
+
+    <!-- App chrome -->
+    <style name="Widget.PawTrack.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">?android:attr/colorBackground</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="titleTextAppearance">@style/TextAppearance.PawTrack.ToolbarTitle</item>
+        <item name="subtitleTextColor">?attr/colorOnSurfaceVariant</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.PawTrack.Caption</item>
+    </style>
+
+    <style name="Widget.PawTrack.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="itemIconSize">@dimen/nav_icon_size</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.PawTrack.LabelSmall</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.PawTrack.LabelSmall</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.PawTrack.BottomNav.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.PawTrack.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorPrimaryContainer</item>
+        <item name="android:width">56dp</item>
+        <item name="android:height">30dp</item>
+    </style>
+
+    <style name="Widget.PawTrack.Progress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="android:height">6dp</item>
+        <item name="trackCornerRadius">3dp</item>
+        <item name="indicatorTrackGapSize">0dp</item>
+        <item name="trackColor">?attr/colorSurfaceVariant</item>
+        <item name="indicatorColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.PawTrack.ListRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/list_row_min_height</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">@dimen/space_18</item>
+        <item name="android:paddingEnd">@dimen/space_14</item>
+    </style>
+
+    <style name="Widget.PawTrack.IconTile" parent="">
+        <item name="android:layout_width">@dimen/icon_tile_size</item>
+        <item name="android:layout_height">@dimen/icon_tile_size</item>
+        <item name="android:background">@drawable/bg_icon_tile</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.PawTrack.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/card_stroke</item>
+        <item name="android:background">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Widget.PawTrack.StatusPill" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_chip_offline</item>
+        <item name="android:fontFamily">@font/cabinet_grotesk_bold</item>
+        <item name="android:paddingStart">@dimen/space_12</item>
+        <item name="android:paddingEnd">@dimen/space_12</item>
+        <item name="android:paddingTop">@dimen/space_6</item>
+        <item name="android:paddingBottom">@dimen/space_6</item>
+        <item name="android:textAppearance">@style/TextAppearance.PawTrack.Caption</item>
+    </style>
+
+    <style name="Widget.PawTrack.EmptyCard" parent="Widget.PawTrack.Card.Floating">
+        <item name="cardCornerRadius">@dimen/corner_hero</item>
+    </style>
+
+    <!-- Dialogs and motion -->
+    <style name="Animation.PawTrack.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/activity_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/activity_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/activity_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/activity_close_exit</item>
+    </style>
+
+</resources>

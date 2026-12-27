@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.PawTrack.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/cd_back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/notification_settings_title" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_horizontal_padding"
+            android:paddingTop="@dimen/space_14"
+            android:paddingEnd="@dimen/screen_horizontal_padding"
+            android:paddingBottom="@dimen/space_32">
+
+            <TextView
+                android:id="@+id/tv_blocked_hint"
+                style="@style/Widget.AppCompat.TextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_banner_error"
+                android:drawableStart="@drawable/ic_info"
+                android:drawablePadding="@dimen/space_12"
+                android:drawableTint="@color/error_red"
+                android:padding="@dimen/space_16"
+                android:text="@string/notifications_blocked_hint"
+                android:textAppearance="@style/TextAppearance.PawTrack.BodySmall"
+                android:textColor="@color/error_red"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_enable_notifications"
+                style="@style/Widget.PawTrack.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="@string/notification_permission_action"
+                android:visibility="gone"
+                app:icon="@drawable/ic_alert" />
+
+            <TextView
+                style="@style/Widget.PawTrack.SectionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_4"
+                android:layout_marginTop="@dimen/space_24"
+                android:text="@string/section_notifications" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PawTrack.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/list_row_min_height"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_20"
+                        android:paddingTop="@dimen/space_16"
+                        android:paddingEnd="@dimen/space_18"
+                        android:paddingBottom="@dimen/space_16">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/notifications_master"
+                                android:textAppearance="@style/TextAppearance.PawTrack.TitleSmall"
+                                android:textColor="?attr/colorPrimary" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:text="@string/notifications_master_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.BodySmall" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_master"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/list_row_min_height"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_18"
+                        android:paddingTop="@dimen/space_14"
+                        android:paddingEnd="@dimen/space_16"
+                        android:paddingBottom="@dimen/space_14">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/icon_tile_size"
+                            android:layout_height="@dimen/icon_tile_size"
+                            android:background="@drawable/bg_icon_tile">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_geofence"
+                                app:tint="?attr/colorPrimary" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_14"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/notifications_geofence"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Body" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_2"
+                                android:text="@string/notifications_geofence_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Caption" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_geofence"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/list_row_min_height"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_18"
+                        android:paddingTop="@dimen/space_14"
+                        android:paddingEnd="@dimen/space_16"
+                        android:paddingBottom="@dimen/space_14">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/icon_tile_size"
+                            android:layout_height="@dimen/icon_tile_size"
+                            android:background="@drawable/bg_icon_tile">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_battery"
+                                app:tint="?attr/colorPrimary" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_14"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/notifications_battery"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Body" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_2"
+                                android:text="@string/notifications_battery_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Caption" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_battery"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/list_row_min_height"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_18"
+                        android:paddingTop="@dimen/space_14"
+                        android:paddingEnd="@dimen/space_16"
+                        android:paddingBottom="@dimen/space_14">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/icon_tile_size"
+                            android:layout_height="@dimen/icon_tile_size"
+                            android:background="@drawable/bg_icon_tile">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_cloud_off"
+                                app:tint="?attr/colorPrimary" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_14"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/notifications_offline"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Body" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_2"
+                                android:text="@string/notifications_offline_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Caption" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_offline"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/list_row_min_height"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_18"
+                        android:paddingTop="@dimen/space_14"
+                        android:paddingEnd="@dimen/space_16"
+                        android:paddingBottom="@dimen/space_14">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/icon_tile_size"
+                            android:layout_height="@dimen/icon_tile_size"
+                            android:background="@drawable/bg_icon_tile">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_charging"
+                                app:tint="?attr/colorPrimary" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_14"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/notifications_charging"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Body" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_2"
+                                android:text="@string/notifications_charging_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.Caption" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_charging"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.PawTrack.SectionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_4"
+                android:layout_marginTop="@dimen/section_spacing"
+                android:text="@string/quiet_hours" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PawTrack.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_20">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/quiet_hours"
+                                android:textAppearance="@style/TextAppearance.PawTrack.TitleSmall" />
+
+                            <TextView
+                                style="@style/Widget.AppCompat.TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:text="@string/quiet_hours_desc"
+                                android:textAppearance="@style/TextAppearance.PawTrack.BodySmall" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switch_quiet"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/quiet_times"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_18"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_quiet_start"
+                            style="@style/Widget.PawTrack.Button.Outlined"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/button_height_small"
+                            android:layout_weight="1"
+                            android:text="@string/quiet_start" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_quiet_end"
+                            style="@style/Widget.PawTrack.Button.Outlined"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/button_height_small"
+                            android:layout_marginStart="@dimen/space_12"
+                            android:layout_weight="1"
+                            android:text="@string/quiet_end" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_test"
+                style="@style/Widget.PawTrack.Button"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/section_spacing"
+                android:text="@string/test_notification"
+                app:icon="@drawable/ic_alert" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
