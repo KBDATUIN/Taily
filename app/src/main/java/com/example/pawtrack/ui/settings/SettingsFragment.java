@@ -14,17 +14,14 @@ import androidx.lifecycle.ViewModelProvider;
 import com.example.pawtrack.BuildConfig;
 import com.example.pawtrack.R;
 import com.example.pawtrack.databinding.FragmentSettingsBinding;
-import com.example.pawtrack.repository.AuthRepository;
 import com.example.pawtrack.ui.account.AccountSettingsActivity;
 import com.example.pawtrack.ui.auth.LoginActivity;
-import com.example.pawtrack.ui.devices.AddDeviceActivity;
 import com.example.pawtrack.utils.Constants;
 import com.example.pawtrack.utils.GlideUtils;
 import com.example.pawtrack.utils.SessionManager;
 import com.example.pawtrack.viewmodel.SettingsViewModel;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.snackbar.Snackbar;
-import com.google.firebase.auth.FirebaseAuth;
 
 /** Settings overview: compact account and pet shortcuts, preferences and logout. */
 public class SettingsFragment extends Fragment {
@@ -55,37 +52,9 @@ public class SettingsFragment extends Fragment {
         bindPreferenceValues();
         binding.tvVersion.setText(getString(R.string.version_format, BuildConfig.VERSION_NAME));
         binding.demoCard.setVisibility(session.isDemoMode() ? View.VISIBLE : View.GONE);
-        if (isAccountSample()) {
-            binding.tvDemoNote.setText(R.string.demo_note_account);
-            binding.demoCard.setOnClickListener(v -> confirmConnectRealTracker());
-        }
 
         setupListeners();
         setupObservers();
-    }
-
-    private boolean isAccountSample() {
-        if (!session.isDemoMode()) {
-            return false;
-        }
-        try {
-            return FirebaseAuth.getInstance().getCurrentUser() != null;
-        } catch (Exception e) {
-            return false;
-        }
-    }
-
-    private void confirmConnectRealTracker() {
-        new MaterialAlertDialogBuilder(requireContext())
-                .setTitle(R.string.connect_real_tracker_title)
-                .setMessage(R.string.connect_real_tracker_message)
-                .setNegativeButton(R.string.action_cancel, null)
-                .setPositiveButton(R.string.action_continue, (dialog, which) -> {
-                    new AuthRepository(requireContext()).exitSampleMode();
-                    startActivity(new Intent(requireContext(), AddDeviceActivity.class));
-                    requireActivity().recreate();
-                })
-                .show();
     }
 
     @Override
